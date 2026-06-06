@@ -1,0 +1,37 @@
+StoreID,City,State,Latitude,Longitude,Sales
+S001,Chennai,Tamil Nadu,13.0827,80.2707,12500
+S002,Bangalore,Karnataka,12.9716,77.5946,22000
+S003,Hyderabad,Telangana,17.3850,78.4867,18000
+S004,Mumbai,Maharashtra,19.0760,72.8777,20000
+S005,Delhi,Delhi,28.7041,77.1025,17000
+S006,Pune,Maharashtra,18.5204,73.8567,9500
+S007,Kolkata,West Bengal,22.5726,88.3639,11000
+S008,Ahmedabad,Gujarat,23.0225,72.5714,9000
+S009,Chennai,Tamil Nadu,13.0827,80.2707,13000
+S010,Bangalore,Karnataka,12.9716,77.5946,24000
+S011,Hyderabad,Telangana,17.3850,78.4867,19000
+S012,Mumbai,Maharashtra,19.0760,72.8777,21000
+S013,Delhi,Delhi,28.7041,77.1025,16000
+S014,Pune,Maharashtra,18.5204,73.8567,12000
+S015,Kolkata,West Bengal,22.5726,88.3639,10500
+S016,Ahmedabad,Gujarat,23.0225,72.5714,9500
+S017,Chennai,Tamil Nadu,13.0827,80.2707,11500
+S018,Bangalore,Karnataka,12.9716,77.5946,26000
+S019,Hyderabad,Telangana,17.3850,78.4867,21000
+S020,Mumbai,Maharashtra,19.0760,72.8777,19500
+S021,Delhi,Delhi,28.7041,77.1025,15500
+S022,Pune,Maharashtra,18.5204,73.8567,13000
+S023,Kolkata,West Bengal,22.5726,88.3639,9800
+S024,Ahmedabad,Gujarat,23.0225,72.5714,8700
+S025,Chennai,Tamil Nadu,13.0827,80.2707,14000
+S026,Bangalore,Karnataka,12.9716,77.5946,23000
+S027,Hyderabad,Telangana,17.3850,78.4867,17000
+S028,Mumbai,Maharashtra,19.0760,72.8777,20500
+S029,Delhi,Delhi,28.7041,77.1025,18000
+S030,Pune,Maharashtra,18.5204,73.8567,12500
+S031,Kolkata,West Bengal,22.5726,88.3639,11500
+S032,Ahmedabad,Gujarat,23.0225,72.5714,9800
+S033,Bangalore,Karnataka,12.9716,77.5946,25000
+S034,Hyderabad,Telangana,17.3850,78.4867,22000
+S035,Chennai,Tamil Nadu,13.0827,80.2707,15000
+S036,Pune,Maharashtra,18.5204,73.8567,11000
